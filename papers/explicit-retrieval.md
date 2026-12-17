@@ -2,9 +2,9 @@
 
 [Home](../README.md) · [Benchmarks](benchmarks.md) · [Direct reading](direct-reading.md) · [Explicit retrieval](explicit-retrieval.md)
 
-**111 methods: 20 retrieval-only and 91 document VQA.** This is the full classification from Appendix Table 6, including parsing, evidence acquisition, generation, learning, and evaluation. [View the original table in the PDF](../paper/long-document-vqa-survey.pdf#page=24).
+**112 methods: 20 retrieval-only and 92 document VQA.** This is the full classification from Appendix Table 6, including parsing, evidence acquisition, generation, learning, and evaluation. [View the original table in the PDF](../paper/long-document-vqa-survey.pdf#page=24).
 
-[Retrieval-only methods (20)](#group-1) · [Document VQA methods (91)](#group-2) · [How to read the table](#how-to-read-the-table)
+[Retrieval-only methods (20)](#group-1) · [Document VQA methods (92)](#group-2) · [How to read the table](#how-to-read-the-table)
 
 Names link to the recorded paper URL or a Google Scholar title search; hover to see the paper title. The year beside the name is the bibliography year; the smaller **(YY.MM)** alongside it is the first-release date. Scroll horizontally to view all 13 columns.
 
@@ -136,6 +136,7 @@ Names link to the recorded paper URL or a Google Scholar title search; hover to 
 | [SCORE&nbsp;(2026)](https://arxiv.org/abs/2609.15800 "Navigating Sparse Evidence: Agentic Visual RAG via Explicit Context Selection and Consolidation")&nbsp;<sub>(26.09)</sub> | arXiv’26 | <img src="../assets/cross.svg" width="12" alt="No"> | <img src="../assets/cross.svg" width="12" alt="No"> | Uni(V) | Page,&nbsp;Elem. | ColQwen(P<sup>V</sup>) + VLM<sup>t</sup>(P<sup>V</sup>;&nbsp;E<sup>V</sup>) | Iterative | Single | Multi&#8209;step | Qwen&#8209;VL | SFT&nbsp;+&#8288;&nbsp;RL | Ans.&nbsp;Ret.&nbsp;Eff. |
 | [TAEC&nbsp;(2026)](https://arxiv.org/abs/2609.37349 "TAEC: Trajectory-Aware Evidence Coordination for Multi-Step Visual RAG")&nbsp;<sub>(26.09)</sub> | arXiv’26 | <img src="../assets/check.svg" width="12" alt="Yes"> | Summary | Mixed(T/&#8288;V) | Page | Qwen&#8209;VL&#8209;Embedding(P<sup>V</sup>) + Keyword(P<sup>T</sup>&#8288;→&#8288;P<sup>V</sup>) + VLM(P<sup>V</sup>) | Iterative | Single | Multi&#8209;step | Gemini | <img src="../assets/cross.svg" width="12" alt="No"> | Ans.&nbsp;Ret.&nbsp;Eff. |
 | [DocSkill&nbsp;(2026)](https://arxiv.org/abs/2610.36759 "DocSkill: Skill-Integrated Agentic Reasoning for Multilingual Multi-Hop Document Question Answering")&nbsp;<sub>(26.10)</sub> | arXiv’26 | <img src="../assets/check.svg" width="12" alt="Yes"> | <img src="../assets/cross.svg" width="12" alt="No"> | Uni(V) | Page,&nbsp;Elem. | Qwen&#8209;VL&#8209;Embedding(P<sup>V</sup>) + VLM<sup>t</sup>(E<sup>V</sup>) | Iterative | Single | Multi&#8209;step | Qwen&#8209;VL | SFT&nbsp;+&#8288;&nbsp;DPO | Ans.&nbsp;Ret.<sup>a</sup> |
+| [DocFS&nbsp;(2026)](https://arxiv.org/abs/2611.12957 "DocFS: File Systems as Agentic Reasoning Environments for Complex Multimodal Document Question Answering")&nbsp;<sub>(26.11)</sub> | arXiv’26 | <img src="../assets/check.svg" width="12" alt="Yes"> | Graph,&nbsp;Tree | Uni(T) | Page,&nbsp;Elem. | Keyword(E<sup>T</sup>) + VLM(E<sup>T</sup>&#8288;→&#8288;[E<sup>TV</sup>,&nbsp;P<sup>V</sup>]) | Iterative | Single | Multi&#8209;step | Qwen3.5/&#8288;DeepSeek&#8209;V4 | <img src="../assets/cross.svg" width="12" alt="No"> | Ans.&nbsp;Eff. |
 
 ## How to read the table
 
